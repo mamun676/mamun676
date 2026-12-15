@@ -1,0 +1,15 @@
+{
+  "name": "mamun676-profile-cards",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Animated GitHub profile cards for mamun676",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "npm run fetch && npm run render"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

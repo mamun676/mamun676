@@ -1,0 +1,49 @@
+{
+  "username": "mamun676",
+  "name": "MAMUN",
+  "role": "Founder of Aalynex · Developer · AWS SBG Lead",
+  "location": "Bihar, India",
+  "about": [
+    "Building Aalynex: creator-editor workspace and AI tools",
+    "Leading AWS Student Builder Group at SEC Sasaram",
+    "Exploring AI, cloud, mobile apps and ECE & VLSI"
+  ],
+  "stack": [
+    "JavaScript",
+    "React Native",
+    "Expo",
+    "Supabase",
+    "AWS",
+    "GitHub",
+    "Node.js",
+    "C++"
+  ],
+  "projects": [
+    {
+      "name": "Aalynex Web",
+      "url": "https://aalynex.com",
+      "description": "Creator-editor marketplace and AI workspace",
+      "tag": "Web"
+    },
+    {
+      "name": "Aalynex Mobile",
+      "url": "https://play.google.com/store/apps/details?id=com.aalynex.mobile",
+      "description": "Android app for creators and editors",
+      "tag": "Mobile"
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/mamun676"
+    },
+    {
+      "name": "Aalynex",
+      "url": "https://aalynex.com"
+    },
+    {
+      "name": "Play Store",
+      "url": "https://play.google.com/store/apps/details?id=com.aalynex.mobile"
+    }
+  ]
+}
